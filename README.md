@@ -31,4 +31,3 @@ Sono laureato in Ingegneria Informatica presso l'Università degli Studi di Sale
 </div>
 
 ---
-📫 **Come contattarmi:** [Inserisci qui il tuo link LinkedIn o il tuo indirizzo email]
