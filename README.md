@@ -23,11 +23,4 @@ Sono laureato in Ingegneria Informatica presso l'Università degli Studi di Sale
 ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 
-### 📊 Statistiche GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JonathanPunzo04&show_icons=true&theme=radical" alt="Statistiche GitHub" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JonathanPunzo04&layout=compact&theme=radical" alt="Linguaggi più usati" width="48%" />
-</div>
-
 ---
