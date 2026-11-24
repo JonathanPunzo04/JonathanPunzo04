@@ -5,10 +5,10 @@
 Sono laureato in Ingegneria Informatica presso l'Università degli Studi di Salerno. Il mio percorso si concentra fortemente sulla sicurezza informatica, con un'attenzione particolare alle metodologie di Security Assessment e Penetration Testing. Mi piace unire la mentalità analitica della sicurezza offensiva con la creatività dello sviluppo software.
 
 ### 🛠 Cosa sto facendo ora
-- 🛡️ Ho condotto un'estesa attività di Penetration Testing sull'ambiente virtuale "Pinky’s Palace v2".
+- 🛡️ Ho condotto un'estesa attività di Penetration Testing.
 - 🔍 Mi occupo dell'analisi pratica di catene di attacco, privilege escalation e classificazione delle vulnerabilità.
-- 💻 Sviluppo automazioni tecniche per la sicurezza impiegando script in Bash e Python.
-- 📱 Continuo a progettare e sviluppare applicazioni mobili cross-platform utilizzando Flutter e Dart, gestendo l'architettura dei dati tramite SQLite.
+- 💻 Lavoro come programmatore Java in Movyon, gruppo Autostrade per l'Italia.
+- 📱 Sto sviluppando un'applicazione per il sociale, con lo scopo di aiutare associazioni del terzo settore nella gestione di risorse e volontari.
 
 ### 💻 Tech Stack & Security Tools
 
